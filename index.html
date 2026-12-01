@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#174d74">
+<title>Stake em moeda</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo" id="logo">US</div>
+    <div><h1 id="titulo">Stake em dólar</h1><p class="sub" id="subtitulo">Suas unidades em dólares americanos.</p></div>
+  </header>
+
+  <div class="tabs">
+    <button data-moeda="USD" class="tab">🇺🇸 Dólar</button>
+    <button data-moeda="ARS" class="tab">🇦🇷 Peso ARG</button>
+  </div>
+
+  <div class="row">
+    <div class="field">
+      <label>Entrada em unidades</label>
+      <div class="input un"><input id="unidades" inputmode="decimal" autocomplete="off"><span>u</span></div>
+      <small>Aceita 2,25 · 2.25 · 2,25u</small>
+    </div>
+    <div class="field">
+      <label>1 unidade em reais</label>
+      <div class="input"><span class="pre">R$</span><input id="valorUnidade" inputmode="decimal" autocomplete="off"></div>
+    </div>
+  </div>
+
+  <div class="cotacao">
+    <div class="linha"><strong id="taxa">Carregando…</strong><button id="atualizar">Atualizar</button></div>
+    <small id="dataCotacao"></small>
+    <small id="status" class="status"></small>
+  </div>
+
+  <div class="secao"><span>Valor da entrada</span><small>Salvo neste aparelho</small></div>
+
+  <div class="card claro">
+    <div><small>EM REAIS</small><div class="valor" id="brl">R$ 0,00</div></div>
+    <button class="copiar" id="copiarBrl">Copiar</button>
+  </div>
+  <div class="card escuro">
+    <div><small id="rotuloDest">EM DÓLARES</small><div class="valor" id="dest">US$ 0.00</div></div>
+    <button class="copiar" id="copiarDest">Copiar</button>
+  </div>
+
+  <button class="todos" id="copiarTodos">Copiar os dois valores</button>
+
+  <footer>
+    <a href="https://www.exchangerate-api.com" target="_blank">Rates By Exchange Rate API</a>
+    <p>Câmbio de referência; pode diferir da sua conta.<br>"Copiar" copia só o número, com ponto decimal.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
